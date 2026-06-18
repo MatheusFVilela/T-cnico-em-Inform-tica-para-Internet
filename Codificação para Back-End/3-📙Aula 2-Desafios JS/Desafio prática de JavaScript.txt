@@ -1,0 +1,12 @@
+Antes de começarmos a codificação para back-end, precisamos refrescar a nossa memória e praticar um pouco de JavaScript. Para isso, preparei um desafio para vocês.
+
+O Desafio:
+
+O desafio é composto por 3 Listas de exercicios, contemplando condicionais, laços de repetição e vetores;
+O reposiório deve conter uma pasta para cada lista de exercicio;
+Cada exercicio deve ser resolvido em um arquivo JS;
+Cada exercicio deve ser resolvido utilizando NodeJS (Bibliotecas auxiliares estão permitidas.); 
+Os desafios devem ser entregues em um repositório no GitHub;
+O README do repositório deve conter: Nome do estudante, turma e um texto curto com a impressão do aluno sobre o desafio;
+O repositório deve estar publico;
+As listas de exercicios estão anexadas nesta atividade. Boa sorte a todos!

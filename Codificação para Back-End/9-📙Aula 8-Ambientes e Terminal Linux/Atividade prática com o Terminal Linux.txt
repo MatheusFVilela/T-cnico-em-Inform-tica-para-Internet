@@ -1,0 +1,11 @@
+ATIVIDADE PARA PRÁTICA DO TERMINAL LINUX
+
+1. Crie uma pasta para a atividade, dentro dela, crie 2 diretórios, nomeie um como BACK e outro como FRONT.
+
+2. A pasta BACK deve conter um arquivo JS com uma função.
+
+3. A pasta FRONT deve conter um arquivo HTML chamado através de um botão a função do JS
+
+4. A criação dos diretórios e arquivos deve ser feito pelo terminal. 
+
+DESAFIO: A programação dentro dos arquivos deve ser feita pelo terminal.

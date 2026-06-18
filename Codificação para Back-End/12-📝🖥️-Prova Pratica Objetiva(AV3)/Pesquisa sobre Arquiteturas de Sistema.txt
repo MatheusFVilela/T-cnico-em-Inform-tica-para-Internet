@@ -1,0 +1,15 @@
+AV3: PARTE PRÁTICA
+
+PESQUISA: Arquitetura de Sistemas.
+
+O trabalho de pesquisa é individual. Você deve utilizar fontes confiáveis para poder encontrar e explicar os seguintes tópicos:
+
+O que é Arquitetura de Sistemas?
+O que é Design Patterns? 
+O que é MVC?
+O que é Onion Arquiteture?
+O que é Clean Arquiteture?
+Como o MVC é utilizado no desenvolvimento Back-End?
+O documento deve possuir Nome completo do estidante, turma e data. Todas as fontes da pesquisa devem ser referenciadas ao final do documento. Não serão aceitos trabalhos tirados de IA (ChatGPT, Gemini, etc.).
+
+A entrega deve ser feita em documento PDF. Esta entrega vale 60% da nota da AV3.

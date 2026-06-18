@@ -1,0 +1,7 @@
+
+>>>> As 4 propriedades para alinhamento com Flex <<<<
+
+display: flex; (Deixar o elemento e os elementos filhos FLEX)
+justify-content: SEIS COMANDOS; (Alinhar horizontalmente - Bichinhos)
+flex-direction: row (linha) ou column (coluna) (Direção do Flex)
+align-items: center ou left ou right (Alinhar verticalmente)

@@ -1,0 +1,11 @@
+Atividade final: De ponta a ponta.
+
+A atividade é individual e OBRIGATÓRIA para todos. A nota dessa atividade será utilizada para complementar a nota de outras avaliações referentes a UC e tambem como nota de recuperação para as avaliações abaixo de 7.
+
+Esta atividade está dividida em 2 partes.
+
+Uma parte teórica com as explicações tecnicas da situação proposta;
+Uma parte reflexiva sobre a trajetória de você durante o curso técnico;
+Utilizando todos os conhecimentos adiquiridos no curso, você, futuro técnico em informática para a internet, deve explicar de forma tecnica e detalhada o fluxo de uma ação de login feito por um usuário. Falando as tecnologias utilizadas, a programação empregada, como essa ação é captada, como ela é processada e quais caminhos ela percorre para fazer a validação e retorno da resposta ao usuário.
+
+O diagrama abaixo representa o fluxo que vocês precisam explicar.

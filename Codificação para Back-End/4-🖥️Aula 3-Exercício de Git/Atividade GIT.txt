@@ -1,0 +1,9 @@
+Atividade de Git.
+
+Atividade em grupo, minimo 2 e máximo 4 integrantes.
+
+Crie um repositório que irá conter os arquivos:
+
+calculadora.js
+readme (colocar nele o nome dos estudantes do grupo)
+Crie branchs especificas para cada função que for programar. O intúito da atividae é que todos possam trabalhar colaborativamente dentro do mesmo projeto, e aprender a resolver conflitos de branch.

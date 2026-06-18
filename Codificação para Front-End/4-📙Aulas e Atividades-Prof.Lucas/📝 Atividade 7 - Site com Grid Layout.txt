@@ -1,0 +1,6 @@
+Elaborar o desenho de um layout simples (no papel ou digital). Criar o layout utilizando grid layout e aplicar um a parte visual no grid criado, adicionando posteriormente os elementos e posicionando.
+
+Sugestão 1: layout de site para exibição de imagens no formato de uma galeria, com cards, fica legalzão :D
+Sugestão 2: Outro tipo de site qualquer, que use card ou espaços / áreas simétricos (as).
+
+ 

@@ -1,0 +1,6 @@
+Pesquisem linguagens de programação utilizadas no BACK-END.
+
+-> Apresentar caracteristicas;
+-> Tipos primitivos;
+-> Programar um "Hello World";
+-> Extra: Como essa linguagem se encaixa no cenário Back-End;

@@ -1,0 +1,6 @@
+Em equipes (dupla, trio, etc), criar uma tela de Login / Cadastro.
+
+Utilizar o Bootstrap para estilização e responsividade.
+Componentes: Floating Input / Labels, Buttons, Images.
+
+Temática Livre :D
